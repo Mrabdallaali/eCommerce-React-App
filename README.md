@@ -1,8 +1,28 @@
-# React + Vite
+# 🛒 Ecommerce React Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Ecommerce web application** built with **React** and **Vite**.  
+This project focuses on clean UI design, reusable components, and scalable front-end architecture while simulating real-world ecommerce flows.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+
+- Browse products with a clean and responsive UI
+- View individual product details
+- Client-side routing with **React Router**
+- Reusable and modular React components
+- API data fetching using **Axios**
+- Icon integration using **Font Awesome**
+- Responsive design for desktop and mobile devices
+- Clean and maintainable project structure
+
+---
+
+## 🛠 Tech Stack
+
+- **React** – Front-end UI library
+- **Vite** – Fast development server and build tool
+- **React Router DOM** – Client-side routing
+- **Axios** – API requests and data fetching
+- **Font Awesome** – Icons
+- **ESLint** – Code quality and linting
