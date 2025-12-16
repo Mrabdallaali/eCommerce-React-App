@@ -2,6 +2,7 @@ import React, { useContext, useEffect, useState } from "react";
 import { AppContext } from "../context/AppContext";
 import Product from "../components/ui/Product";
 import ProductSkeleton from "../components/ui/ProductSkeleton";
+import { Link } from "react-router-dom";
 
 const ProductsPage = () => {
   const { products } = useContext(AppContext);
@@ -13,21 +14,25 @@ const ProductsPage = () => {
       (product) => product.category === filter
     );
 
-    setFilteredProducts(filterProductsList);
+    setFilteredProducts(filterProductsList)
   }, [filter]);
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [])
 
   return (
     <section id="all-products">
       <div className="container">
         <div className="row all-products__row">
           <div className="products__header">
-            <a href="/" className="products__header__link">
+            <Link to="/" className="products__header__link">
               <span className="products__header__link__text">{"< Home"}</span>
-            </a>
+            </Link>
             <h1 className="products__header__title">Products</h1>
             <select
+              value={filter}
               onChange={(event) => setFilter(event.target.value)}
-              defaultValue="Default"
               className="products__header__filter"
             >
               <option
@@ -77,10 +82,10 @@ const ProductsPage = () => {
           </div>
           <div className="products__list">
             {products.length > 0
-              ? (filteredProducts.length > 0 ? filteredProducts : products).map(
-                  (product) => <Product product={product} key={product.id} />
-                )
-              : new Array(20).fill(0).map(() => <ProductSkeleton />)}
+              ? (filteredProducts.length > 0 ? filteredProducts : products).map((product) => (
+                  <Product product={product} key={product.id} />
+                ))
+              : new Array(20).fill(0).map((_, index) => <ProductSkeleton key={index} />)}
           </div>
         </div>
       </div>
